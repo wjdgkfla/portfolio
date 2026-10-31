@@ -18,6 +18,21 @@ function ProjectThumb({ id }) {
       </svg>
     );
   }
+  if (id === "univmarket") {
+    return (
+      <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <pattern id="grid-um" width="20" height="20" patternUnits="userSpaceOnUse">
+            <path d="M 20 0 L 0 0 0 20" fill="none" stroke="currentColor" strokeWidth="0.5" opacity="0.18" />
+          </pattern>
+        </defs>
+        <rect width="400" height="220" fill="url(#grid-um)" />
+        <rect x="60" y="50" width="80" height="100" rx="10" fill="currentColor" opacity="0.92" />
+        <rect x="155" y="70" width="80" height="100" rx="10" fill="currentColor" opacity="0.55" />
+        <rect x="250" y="50" width="80" height="100" rx="10" fill="currentColor" opacity="0.28" />
+      </svg>
+    );
+  }
   if (id === "rml") {
     return (
       <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice">

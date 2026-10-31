@@ -20,6 +20,12 @@ Python and Snowflake ETL pipeline built during an internship at INTO Mason. Impr
 **Responsible Machine Learning**
 Graduate capstone (DNSC 6330, GWU) applying fairness auditing, subgroup error analysis, calibration, and model evaluation to high-stakes ML systems.
 
+**Ground Truth**
+Graduate capstone: a workforce-analytics decision tool (Next.js, SQLite, guided analyst with optional LLM) that moves managers from evidence to a tracked intervention. Synthetic data.
+
+**UnivMarket**
+Multi-campus student marketplace built with Flutter and Supabase, in staged launch at GMU and GWU.
+
 **Mason Market**
 Cross-platform mobile marketplace for GMU students built with Flutter and Firebase. In development.
 
