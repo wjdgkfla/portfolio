@@ -53,7 +53,7 @@ const PORTFOLIO = {
       year: "2026",
       kind: "Graduate Capstone · GWU MSBA",
       blurb: "A workforce-analytics decision tool that takes a manager from reviewing a team, to investigating the evidence, to agreeing on a feasible intervention and tracking whether it delivered.",
-      details: "Next.js app over a read-only SQLite dataset of 36 school-workforce teams and 72 implementation histories. A guided analyst routes natural-language questions into parameterized SQL and shows its SQL and sources, while managers compare three concrete options per need, record the decision, assign owners and dates, and review outcomes. Includes a retention-cost calculator, ICS and JSON exports, and an optional Azure OpenAI or OpenAI connection with an encrypted session key. All workforce data is synthetic.",
+      details: "Next.js app over a read-only SQLite dataset covering 109 schools and district units, with 72 implementation histories. An AI analyst writes read-only SQL for natural-language questions and shows its SQL and sources, while managers compare three concrete options per need, record the decision, assign owners and dates, and review outcomes. Includes a retention-cost calculator, PDF and calendar (ICS) exports, and an Azure OpenAI connection with an encrypted session key for the analyst. All workforce data is synthetic.",
       stack: ["Next.js", "React", "SQLite", "Python", "Recharts", "Azure OpenAI"],
       role: "Capstone team · analytics + development",
       link: "https://ground-truth-kohl-six.vercel.app",
