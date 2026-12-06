@@ -99,6 +99,18 @@ const PORTFOLIO = {
 
   experience: [
     {
+      company: "George Washington University",
+      role: "Teaching Assistant · DNSC 3288",
+      where: "Washington, DC",
+      when: "Aug 2026 — Dec 2026",
+      bullets: [
+        "Support about 30 students in Big Data, Predictive Analytics, and Ethics (DNSC 3288), taught by Prof. Michael Akinwumi.",
+        "Grade coursework and hold weekly virtual office hours.",
+        "Consult student teams and individuals on their course projects.",
+        "Led several class sessions and oversaw the midterm exam.",
+      ],
+    },
+    {
       company: "Vaco",
       role: "Content Analyst",
       where: "Fairfax, VA · Remote",
